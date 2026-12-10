@@ -20,3 +20,8 @@ Python, SQL, PySpark · AWS (S3, Lambda, Glue, Athena) · scikit-learn, PyTorch,
 ## Contact
 
 nischalsub1234@gmail.com · [LinkedIn](https://www.linkedin.com/in/subedinischal)
+
+## Preprints
+
+- Subedi, N., Uddin, K., Malla, A., Karki, R. (2026). SMS Spam Classification Using BERT and Naive Bayes. Zenodo. https://doi.org/10.5281/zenodo.25063470
+- Karki, R., Uddin, K., Subedi, N. (2026). Comparing Accuracy and Faithfulness in Retrieval-Augmented Question Answering over a Technical Rulebook: A Pilot Study. Zenodo. https://doi.org/10.5281/zenodo.25062667
